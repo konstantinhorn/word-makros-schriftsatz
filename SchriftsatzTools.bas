@@ -11,9 +11,8 @@ Sub PlatzhalterEinfuegen()
     oRange.HighlightColorIndex = wdYellow
     oRange.Collapse Direction:=wdCollapseEnd
     oRange.Select
-    Selection.Font.Highlight = False
+    Selection.Range.HighlightColorIndex = wdNoHighlight
 End Sub
-
 ' -------------------------------------------------------------
 
 Sub NaechstenPlatzhalterAnspringen()
